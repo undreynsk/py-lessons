@@ -29,10 +29,12 @@
 }
 
 /* код - главное содержимое слайда, поэтому крупнее обычного */
+/* фон белый, как в IDLE: на экране то же, что дети видят у себя */
 .slidev-layout pre {
   padding: 1rem 1.2rem !important;
   border-radius: 0.5rem;
-  background: #f4f4f7 !important;
+  background: #fff !important;
+  border: 1px solid #e4e4ea;
 }
 
 .slidev-layout pre code {
