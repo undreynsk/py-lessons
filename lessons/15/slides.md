@@ -5,7 +5,7 @@ colorSchema: light
 routerMode: hash
 lineNumbers: false
 transition: none
-mdc: true
+mdc: false
 drawings:
   persist: false
 ---
