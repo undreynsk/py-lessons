@@ -20,17 +20,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Нативный биндинг oxc-parser нужен только на Windows, на Linux пакет
-      # не ставится - убираем его из зависимостей перед установкой.
-      - name: Drop windows-only binding
-        run: |
-          node -e "
-            const fs = require( 'fs' );
-            const p  = JSON.parse( fs.readFileSync( 'package.json', 'utf8' ) );
-            delete p.dependencies[ '@oxc-parser/binding-win32-x64-msvc' ];
-            fs.writeFileSync( 'package.json', JSON.stringify( p, null, 2 ) );
-          "
-
       - uses: pnpm/action-setup@v4
         with:
           version: 10

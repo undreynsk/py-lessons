@@ -14,12 +14,12 @@
     "export15": "slidev export lessons/15/slides.md --dark false --output lessons/15/15-lesson.pdf"
   },
   "dependencies": {
-    "@oxc-parser/binding-win32-x64-msvc": "0.153.0",
-    "@slidev/cli": "51.8.2",
+    "@slidev/cli": "53.5.2",
     "@slidev/theme-default": "^0.25.0",
     "vue": "^3.5.13"
   },
   "devDependencies": {
+    "@slidev/types": "53.5.2",
     "playwright-chromium": "^1.66.1"
   }
 }
