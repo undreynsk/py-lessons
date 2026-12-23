@@ -3,11 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev13": "node scripts/free-port.mjs && slidev lessons/13/slides.md --port 3030 --open",
-    "dev15": "node scripts/free-port.mjs && slidev lessons/15/slides.md --port 3030 --open",
     "build13": "slidev build lessons/13/slides.md --base /py-lessons/13/ --out ../../dist/13",
+    "build14": "slidev build lessons/14/slides.md --base /py-lessons/14/ --out ../../dist/14",
     "build15": "slidev build lessons/15/slides.md --base /py-lessons/15/ --out ../../dist/15",
+    "dev13": "node scripts/free-port.mjs && slidev lessons/13/slides.md --port 3030 --open",
+    "dev14": "node scripts/free-port.mjs && slidev lessons/14/slides.md --port 3030 --open",
+    "dev15": "node scripts/free-port.mjs && slidev lessons/15/slides.md --port 3030 --open",
     "export13": "slidev export lessons/13/slides.md --dark false --output lessons/13/13-lesson.pdf",
+    "export14": "slidev export lessons/14/slides.md --dark false --output lessons/14/14-lesson.pdf",
     "export15": "slidev export lessons/15/slides.md --dark false --output lessons/15/15-lesson.pdf"
   },
   "dependencies": {
